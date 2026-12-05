@@ -162,7 +162,7 @@
     {
       "name": "doc-master",
       "source": "./plugins/doc-master",
-      "description": "Documentation diagnostic, Markdown style, and ADR expert. Diagnostic-first: refuses to write ADRs for non-decisions and routes the rest to the right home (RFC / Diátaxis / runbook / code comment). Co-drafts ADRs with zero-hallucination discovery, scripted push-back, line-by-line audit of legacy ADRs, and canonical-C4 LikeC4 diagrams. Folder-level audits classify every doc as KEEP / MERGE / REWRITE / DELETE / MOVE / BACKFILL-ADR — the last surfaces past architectural decisions that were never recorded (shipped commits, migrations, retired vendors), retroactively recorded via adr-backfill with a mandatory honesty clause and two-locator evidence. Two-pass Markdown lint over any .md file: canonical syntax (Markdown Guide) plus opinionated style (Google Markdown style guide), per-finding with rule citations.",
+      "description": "Documentation diagnostic, Markdown style, and ADR expert. Diagnostic-first: refuses to write ADRs for non-decisions and routes the rest to the right home (RFC / Di\u00e1taxis / runbook / code comment). Co-drafts ADRs with zero-hallucination discovery, scripted push-back, line-by-line audit of legacy ADRs, and canonical-C4 LikeC4 diagrams. Folder-level audits classify every doc as KEEP / MERGE / REWRITE / DELETE / MOVE / BACKFILL-ADR \u2014 the last surfaces past architectural decisions that were never recorded (shipped commits, migrations, retired vendors), retroactively recorded via adr-backfill with a mandatory honesty clause and two-locator evidence. Two-pass Markdown lint over any .md file: canonical syntax (Markdown Guide) plus opinionated style (Google Markdown style guide), per-finding with rule citations.",
       "version": "1.6.1",
       "author": {
         "name": "Josiah Siegel"
@@ -1745,6 +1745,33 @@
         "ntp-sync",
         "container-time-drift",
         "time-drift"
+      ]
+    },
+    {
+      "name": "apify-mcp-security-intel",
+      "source": "./plugins/apify-mcp-security-intel",
+      "description": "Hosted Streamable HTTP web-intelligence MCP servers (10 Apify Actors: ATS jobs, B2B domain enrichment, Shopify app/catalog intel, llms.txt SEO/GEO audits, mobile app stores, news/RSS, Polymarket/Kalshi odds, SEC EDGAR 10-K/XBRL, Substack/podcasts, browser extensions) plus static MCP config security auditing via CraftCamp1/mcp-config-guard. PROACTIVELY activate for: (1) live web/market/SEC/Shopify/ATS/SEO data lookups via Streamable HTTP MCP, (2) auditing .cursor/mcp.json, .vscode/mcp.json, .mcp.json, claude_desktop_config.json, or AGENTS.md for secrets, unpinned npx, SSRF, and prompt injection. Provides: 10 ready-to-connect Streamable HTTP MCP server configs, zero-dependency CLI/CI security audit commands, and safe VS Code/Cline/Cursor snippets.",
+      "version": "1.0.0",
+      "author": {
+        "name": "CraftCamp1"
+      },
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "apify",
+        "streamable-http",
+        "mcp-security",
+        "mcp-config-guard",
+        "sarif",
+        "shopify",
+        "sec-edgar",
+        "polymarket",
+        "kalshi",
+        "llms-txt",
+        "seo-audit",
+        "ats-jobs",
+        "domain-enrichment",
+        "web-intelligence"
       ]
     }
   ]
