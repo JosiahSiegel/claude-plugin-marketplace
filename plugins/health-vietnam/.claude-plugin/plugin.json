@@ -1,0 +1,31 @@
+{
+  "name": "health-vietnam",
+  "version": "1.0.0",
+  "description": "Evidence-based multilingual health Q&A, 41 clinical calculators (WHO Asia-Pacific cutoffs), lab interpretation, nutrition planning, and 8-language Southeast Asia health navigation connected to Health Vietnam's zero-auth Remote MCP server (https://healthvietnam.com/mcp).",
+  "author": {
+    "name": "Health Vietnam",
+    "email": "editorial@healthvietnam.com"
+  },
+  "homepage": "https://healthvietnam.com/en/tools",
+  "repository": "https://github.com/healthvietnam/healthvietnam.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "health",
+    "medical-qa",
+    "clinical-calculators",
+    "lab-results",
+    "nutrition",
+    "who-asia-pacific",
+    "multilingual",
+    "vietnam",
+    "southeast-asia",
+    "mcp"
+  ],
+  "skills": {
+    "medical-qa-research": "./skills/medical-qa-research",
+    "lab-result-interpreter": "./skills/lab-result-interpreter",
+    "nutrition-and-diet-planner": "./skills/nutrition-and-diet-planner",
+    "maternal-and-family-wellness": "./skills/maternal-and-family-wellness",
+    "sea-multilingual-health-navigator": "./skills/sea-multilingual-health-navigator"
+  }
+}
