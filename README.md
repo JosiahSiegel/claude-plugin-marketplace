@@ -73,6 +73,10 @@ Plugin versions are defined in [`.claude-plugin/marketplace.json`](./.claude-plu
 - **[windows-path-master](./plugins/windows-path-master)** ([Docs](./plugins/windows-path-master/README.md)) - Windows path resolution and Git Bash compatibility for Claude Code file operations.
 - **[cloudflare-master](./plugins/cloudflare-master)** ([Docs](./plugins/cloudflare-master/README.md)) - Cloudflare Workers, Pages, AI, storage primitives, Zero Trust, MCP, observability, and CI/CD.
 
+### Healthcare and domain knowledge
+
+- **[health-vietnam](./plugins/health-vietnam)** ([Docs](./plugins/health-vietnam/README.md)) - Multilingual medical Q&A, WHO Asia-Pacific clinical calculators, lab literacy, and nutrition planning skills paired with Health Vietnam's zero-auth Remote MCP.
+
 ## 🤝 Contributing
 
 Want to add a plugin to this marketplace? See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for guidelines.

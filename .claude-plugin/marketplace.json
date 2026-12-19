@@ -1746,6 +1746,27 @@
         "container-time-drift",
         "time-drift"
       ]
+    },
+    {
+      "name": "health-vietnam",
+      "source": "./plugins/health-vietnam",
+      "description": "Evidence-based multilingual health Q&A, 41 clinical calculators (WHO Asia-Pacific cutoffs), lab interpretation, nutrition planning, and 8-language Southeast Asia health navigation connected to Health Vietnam's zero-auth Remote MCP server (https://healthvietnam.com/mcp).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Health Vietnam"
+      },
+      "keywords": [
+        "health",
+        "medical-qa",
+        "clinical-calculators",
+        "lab-results",
+        "nutrition",
+        "who-asia-pacific",
+        "multilingual",
+        "vietnam",
+        "southeast-asia",
+        "mcp"
+      ]
     }
   ]
 }
